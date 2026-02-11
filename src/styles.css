@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: #020617;
+  color: #e2e8f0;
+}
+
+.card {
+  @apply bg-slate-900/80 border border-slate-800 rounded-xl shadow-soft;
+}
+
+.input {
+  @apply bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-500;
+}
+
+.btn {
+  @apply rounded-lg px-4 py-2 text-sm font-medium transition;
+}
+
+.btn-primary {
+  @apply btn bg-emerald-600 hover:bg-emerald-500 text-white;
+}
+
+.btn-secondary {
+  @apply btn bg-blue-700 hover:bg-blue-600 text-white;
+}
+
+.btn-ghost {
+  @apply btn bg-slate-800 hover:bg-slate-700 text-slate-100;
+}
+
+.flip-card { perspective: 1000px; }
+.flip-inner { position: relative; width: 100%; min-height: 12rem; transition: transform 0.5s; transform-style: preserve-3d; }
+.flip-inner.flipped { transform: rotateY(180deg); }
+.flip-face { position: absolute; inset: 0; backface-visibility: hidden; }
+.flip-back { transform: rotateY(180deg); }
